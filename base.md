@@ -1,0 +1,3 @@
+https://docs.google.com/spreadsheets/d/1MXlsYLV1jge-Vt0vS0-FdlLPDJ_0YPBgs5A-yFuKUlw/edit?gid=2001760233#gid=2001760233
+
+ 구글 시트를 데이터 소스로 쓰는 대시보드를 만들어줘.      먼저 이 시트의 데이터를 살펴보고, 어떤 열이 있고 어떤 값들이 들어있는지 파악해줘.    그다음 이 데이터에 가장 잘 맞는 대시보드(요약 지표 + 차트 + 표)를 네가 알아서 설계해서 만들어줘.      기술 스택: Next.js + TypeScript + Tailwind + recharts, Google Sheets API(읽기 전용, 서비스 계정), Vercel 배포.    시트 비밀키는 서버에서만 쓰고 브라우저에 노출되면 안 돼.      만들기 전에 어떤 지표와 차트를 넣을지 먼저 제안해주고, 내가 확인하면 진행해줘.  
